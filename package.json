@@ -1,0 +1,16 @@
+{
+  "name": "codealpha-project-management-tool",
+  "version": "1.0.0",
+  "description": "CodeAlpha Full Stack Development Task 3: Project Management Tool (Trello/Asana style) with real-time WebSocket updates and notifications.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
